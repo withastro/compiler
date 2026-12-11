@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+>
+> The Go + WASM Astro compiler has been replaced by a new compiler written in Rust:
+> **[withastro/compiler-rs](https://github.com/withastro/compiler-rs)** (`@astrojs/compiler-rs` on npm).
+> Please open new issues and pull requests there.
+
 # Astro Compiler
 
 Astro’s [Go](https://golang.org/) + WASM compiler.
